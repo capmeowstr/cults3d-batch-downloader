@@ -1,0 +1,21 @@
+# Local secrets, cookies & browser profiles
+.env
+.env.*
+!.env.example
+*cookies*
+*session*
+profile/
+browser-profile/
+
+# Local downloads, exports & logs
+downloads/
+output/
+*.stl
+*.zip
+*.log
+*.tmp
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
